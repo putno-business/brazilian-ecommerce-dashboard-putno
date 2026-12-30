@@ -9,7 +9,7 @@ Proyek ini bertujuan untuk menganalisis kinerja bisnis, efisiensi logistik, dan 
 
 ## 🛠️ Tools & Technologies Used
 *   **Data Visualization & BI:** Looker Studio (Google Data Studio)
-*   **Data Preparation/Cleaning:** [SQL / Python]
+*   **Data Preparation/Cleaning:** SQL, Python
 *   **Dataset:** Olist E-Commerce Public Dataset (Kaggle)
 
 ## 📊 Dashboard Previews & Key Insights
@@ -18,7 +18,6 @@ Proyek ini bertujuan untuk menganalisis kinerja bisnis, efisiensi logistik, dan 
 <img src="https://i.ibb.co.com/Y7CxRxdy/E-Commerce-1-page-0002.jpg" width="400">
 
 *   **Insight:** Perusahaan menghasilkan total *revenue* sebesar R$ 15,97 Juta dengan tren pertumbuhan yang konsisten positif sepanjang tahun 2017 hingga pertengahan 2018. 
-*   **Product Strategy:** Kategori `cool_stuff` merupakan penyumbang omzet tertinggi bagi Olist, sehingga ideal untuk dijadikan fokus kampanye *marketing* selanjutnya.
 *   **Geographical Gap:** Mayoritas mutlak perputaran uang dan basis pelanggan terpusat di kawasan pesisir Tenggara (khususnya São Paulo), menunjukkan area yang belum tergarap di wilayah Utara dan Barat Brasil.
 
 ### 2. Logistics & Delivery Efficiency
@@ -34,9 +33,8 @@ Proyek ini bertujuan untuk menganalisis kinerja bisnis, efisiensi logistik, dan 
 *   **Actionable Recommendation:** Tim Quality Control perlu melakukan investigasi ketat pada penjual di kategori `audio` dan `market_place`, karena dua kategori ini menyumbang keluhan pelanggan tertinggi dengan rata-rata rating terburuk (di bawah 4.10).
 
 ## 🚀 Conclusions & Recommendations
-1.  **Fokus Pemasaran:** Alokasikan *budget* promosi untuk menggenjot penjualan produk di kategori `cool_stuff` dan targetkan promosi ke kota-kota kecil yang memiliki nilai *Customer Spend* tinggi.
-2.  **Ekspansi Wilayah:** Lakukan riset kelayakan untuk membangun pusat distribusi (*fulfillment center*) di luar São Paulo guna menekan biaya logistik dan memperluas pangsa pasar ke wilayah lain.
-3.  **Audit Kualitas:** Terapkan standar penalti atau teguran kepada mitra penjual (seller) di kategori produk yang secara konsisten menerima ulasan buruk.
+1.  **Ekspansi Wilayah:** Lakukan riset kelayakan untuk membangun pusat distribusi (*fulfillment center*) di luar São Paulo guna menekan biaya logistik dan memperluas pangsa pasar ke wilayah lain.
+2.  **Audit Kualitas:** Terapkan standar penalti atau teguran kepada mitra penjual (seller) di kategori produk yang secara konsisten menerima ulasan buruk.
 
 ---
-*Created by [Dian Nova Harial Putra] - [2026]* | *Let's connect on [LinkedIn](https://www.linkedin.com/in/nova-putra/)!*
+*Created by Dian Nova Harial Putra - 2026* | *Let's connect on [LinkedIn](https://www.linkedin.com/in/nova-putra/)!*
